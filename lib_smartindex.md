@@ -1,0 +1,2 @@
+# Lib > Smartindex
+## getNamespaceDataDirectory
